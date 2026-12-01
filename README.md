@@ -20,7 +20,7 @@ Currently open to engineering opportunities.
 
   <img src="https://raw.githubusercontent.com/MustafaKhodir/seed-robot/main/media/photos/robot-front.jpg" alt="The seed robot: a TurtleBot3 with the Arduino on top and the 3D printed seed pot on the side" width="340">
 
-- [Autonomous delivery vehicle](https://github.com/MustafaKhodir/autonomous-delivery-vehicle): A proof of concept for a sensor based car that carries medication and snacks to elderly people, with a 3D printed holder. I led the team as Scrum project manager, and designed the 3D printed parts and mounts, the electronics and wiring, and the software architecture, using AutoCAD and SolidWorks. I also wrote the motion code.
+- [Autonomous delivery vehicle](https://github.com/MustafaKhodir/autonomous-delivery-vehicle): A proof of concept for a sensor based car that carries medication and snacks to elderly people, with a 3D printed holder. I led the team as Scrum project manager, and designed the 3D printed parts and mounts in TinkerCAD and SolidWorks, and the electronics, wiring and software architecture in AutoCAD and SolidWorks. I also wrote the motion code.
 
   <img src="https://raw.githubusercontent.com/MustafaKhodir/autonomous-delivery-vehicle/main/media/photos/car-front-ultrasonic-sensors.jpg" alt="The delivery car with two ultrasonic sensors on its printed front mount" width="340">
 
@@ -28,7 +28,7 @@ Currently open to engineering opportunities.
 
   <img src="https://raw.githubusercontent.com/MustafaKhodir/dobot-robotic-arm/main/media/photos/dobot-suction-cup-wooden-block.jpg" alt="The DoBot Magician holding a block on its suction cup" width="340">
 
-- [Pepper humanoid robot interface](https://github.com/MustafaKhodir/pepper-hospital-assistant): A team project where we set up a SoftBank Pepper as a hospital assistant that listens for a ward name, gives information about it and guides the visitor there, built in Choregraphe. I led the team, designed the user interface and the logo, ran the project in Jira, worked on part of the Choregraphe programming and led the final presentation.
+- [Pepper humanoid robot interface](https://github.com/MustafaKhodir/pepper-hospital-assistant): A team project where we set up a SoftBank Pepper as a hospital assistant that listens for a ward name, gives information about it and guides the visitor there, built in Choregraphe. I led the team, designed the logo and the first sketch of the user interface, ran the project in Jira, worked on part of the Choregraphe programming and led the final presentation.
 
   <img src="media/pepper-choregraphe-hospital-assistant.png" alt="The Hospital Assistant behaviour in Choregraphe, with speech recognition, the ward switch and Pepper in the robot view" width="340">
 
