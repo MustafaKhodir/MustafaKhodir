@@ -58,7 +58,7 @@ Currently open to engineering opportunities.
 
 - [Counting traffic on London's road cameras](https://github.com/MustafaKhodir/car-counter): Counts vehicles crossing a line on real Transport for London JamCam footage, split by direction, with background subtraction, blob tracking and a counting line tuned per camera. 89% agreement with my own hand count on held out clips.
 
-  <img src="https://raw.githubusercontent.com/MustafaKhodir/car-counter/main/media/demo/car-counter.gif" alt="The car counter running on a London JamCam clip, counting vehicles as they cross the line" width="340">
+  <img src="https://raw.githubusercontent.com/MustafaKhodir/car-counter/main/media/demo/car-counter.gif" alt="The car counter running on two London JamCam clips, counting vehicles as they cross the line" width="340">
 
 - [C.A.R.E.S.](https://heycares.com): The company I founded. A platform that helps older adults live independently, with medication and appointment reminders, an SOS alert to their care circle, and a caregiver portal.
 
