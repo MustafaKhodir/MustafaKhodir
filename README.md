@@ -20,7 +20,7 @@ Currently open to engineering opportunities.
 
   <img src="https://raw.githubusercontent.com/MustafaKhodir/seed-robot/main/media/photos/robot-front.jpg" alt="The seed robot: a TurtleBot3 with the Arduino on top and the 3D printed seed pot on the side" width="340">
 
-- [Autonomous delivery vehicle](https://github.com/MustafaKhodir/autonomous-delivery-vehicle): A proof of concept for a sensor based car that carries medication and snacks to elderly people, with a 3D printed holder. I led the team as Scrum project manager, and designed the 3D printed parts and mounts in TinkerCAD and SolidWorks, and the electronics, wiring and software architecture in AutoCAD and SolidWorks. I also wrote the motion code.
+- [Autonomous delivery vehicle](https://github.com/MustafaKhodir/autonomous-delivery-vehicle): A proof of concept for a sensor based car that carries medication and snacks to elderly people, with a 3D printed holder. I led the team as Scrum project manager, designed the 3D printed parts and mounts in TinkerCAD and SolidWorks, designed the electronics and wiring in AutoCAD and SolidWorks, and planned the software architecture. I also wrote the motion code.
 
   <img src="https://raw.githubusercontent.com/MustafaKhodir/autonomous-delivery-vehicle/main/media/photos/car-front-ultrasonic-sensors.jpg" alt="The delivery car with two ultrasonic sensors on its printed front mount" width="340">
 
