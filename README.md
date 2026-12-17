@@ -1,7 +1,5 @@
 # Mustafa Khodir · Robotics Engineer
 
-**I build robots from the first sketch to the last line of code, then prove them on real hardware.**
-
 https://github.com/user-attachments/assets/b0ff2f5e-0147-45e2-b7c3-ae22802a5ccb
 
 Hi, I'm Mustafa.
