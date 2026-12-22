@@ -38,7 +38,7 @@ Currently open to engineering opportunities.
 
   <img src="https://raw.githubusercontent.com/MustafaKhodir/embedded-c-mbed/main/media/board-game-begins.jpg" alt="The mbed board mid game, with the LCD showing seven guesses left and the LED bar lit" width="340">
 
-- [Electronics labs](https://github.com/MustafaKhodir/electronics-labs): Digital and analogue circuits designed in Multisim, then built and measured on the bench. A half adder and full adder timed on a logic analyser in Multisim, an RS232 transmitter on logic boards, an op amp integrator used to measure capacitance, and a mains power supply characterised stage by stage.
+- [Electronics labs](https://github.com/MustafaKhodir/electronics-labs): Digital and analogue circuits designed in Multisim, then built and measured on the bench. A half adder and full adder timed on a logic analyser in Multisim, RS232 transmitter logic on logic boards, an op amp integrator used to measure capacitance, and a mains power supply characterised stage by stage.
 
   <img src="https://raw.githubusercontent.com/MustafaKhodir/electronics-labs/main/media/photos/power-supply-board-probes.jpg" alt="The power supply board with two oscilloscope probes on the rectifier and smoothing capacitor" width="340">
 
